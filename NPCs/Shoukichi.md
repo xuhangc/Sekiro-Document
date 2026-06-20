@@ -1,0 +1,5 @@
+# Shoukichi
+
+**Categories:** Characters
+
+---
